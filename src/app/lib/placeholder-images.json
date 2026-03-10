@@ -1,0 +1,17 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "chart-preview",
+      "description": "Financial market chart showing price fluctuations",
+      "imageUrl": "https://picsum.photos/seed/quantlink-chart/800/400",
+      "imageHint": "stock market chart"
+    },
+    {
+      "id": "avatar-user",
+      "description": "User profile avatar",
+      "imageUrl": "https://picsum.photos/seed/aditya/100/100",
+      "imageHint": "person portrait"
+    }
+  ]
+}
